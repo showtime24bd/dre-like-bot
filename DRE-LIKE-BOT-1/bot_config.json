@@ -1,0 +1,51 @@
+{
+    "screen_resolution": {
+        "width": 1280,
+        "height": 720
+    },
+    "coordinates": {
+        "play_button": {
+            "x": 640,
+            "y": 600
+        },
+        "start_match": {
+            "x": 640,
+            "y": 650
+        },
+        "clash_squad_mode": {
+            "x": 800,
+            "y": 400
+        },
+        "training_mode": {
+            "x": 400,
+            "y": 400
+        },
+        "lobby_ok": {
+            "x": 640,
+            "y": 500
+        },
+        "confirm_button": {
+            "x": 640,
+            "y": 520
+        },
+        "close_popup": {
+            "x": 640,
+            "y": 400
+        }
+    },
+    "movement_keys": [
+        "w",
+        "a",
+        "s",
+        "d"
+    ],
+    "match_duration": 240,
+    "lobby_wait": 15,
+    "afk_mode": true,
+    "auto_loot": false,
+    "unlimited_mode": true,
+    "retry_on_error": true,
+    "max_errors": 10,
+    "auto_level_up": true,
+    "survival_time": 150
+}

@@ -1,0 +1,11 @@
+{
+  "auto_gameplay_enabled": true,
+  "access_token": "2D0757A529EA05570E53BBB3DBDB4A0C4BE83BE041A5973E3D08C32D9F213D2E29D14D333860AD0624E2A2581136716FD3011B6AEE72F3D0C9643DB1061F886537A6617F24022BC607A0DA96B641B4C3",
+  "region": "BD",
+  "matches_per_session": 50,
+  "continuous_mode": true,
+  "match_delay_seconds": 20,
+  "gameplay_duration_seconds": 180,
+  "auto_restart_on_error": true,
+  "max_daily_matches": 200
+}
